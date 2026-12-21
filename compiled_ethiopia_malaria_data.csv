@@ -1,0 +1,18 @@
+level,period,variable,value,unit,source_url
+National,2019,reported cases,900000,approx,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON542
+National,2021,reported cases,1300000,cases,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON542
+National,2022,reported cases,3300000,cases,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON542
+National,2023,reported cases,4100000,cases,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON542
+National,2024 (1 Jan-20 Oct),reported cases,7300000,more than,https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON542
+National FMoH,2019,reported cases,904495,cases,https://doi.org/10.1371/journal.pone.0322570
+National FMoH,2022,reported cases,1504405,cases,https://doi.org/10.1371/journal.pone.0322570
+National FMoH,2021,reported cases,1100000,approx,https://www.afro.who.int/sites/default/files/2023-08/Ethiopia.pdf
+Population at risk,2022,population,101500000,persons,https://www.afro.who.int/sites/default/files/2023-08/Ethiopia.pdf
+Central Ethiopia,2019,confirmed,2739,cases (tested 46984),https://doi.org/10.1186/s12936-026-05873-5
+Central Ethiopia,2020,confirmed,16258,cases (tested 67179),https://doi.org/10.1186/s12936-026-05873-5
+Central Ethiopia,2021,confirmed,13015,cases (tested 57795),https://doi.org/10.1186/s12936-026-05873-5
+Central Ethiopia,2022,confirmed,19784,cases (tested 68230),https://doi.org/10.1186/s12936-026-05873-5
+Central Ethiopia,2023,confirmed,17230,cases (tested 67993),https://doi.org/10.1186/s12936-026-05873-5
+Central Ethiopia,2024,confirmed,17577,cases (tested 60309),https://doi.org/10.1186/s12936-026-05873-5
+Gedeo Zone,2021,confirmed,4648,cases,https://doi.org/10.1186/s12936-026-06179-2
+Gedeo Zone,2025,confirmed,39727,cases,https://doi.org/10.1186/s12936-026-06179-2
